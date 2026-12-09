@@ -1,20 +1,20 @@
 {
-  "name": "plutoprint",
-  "package": "plutoprint",
-  "version": "1.0.0",
-  "title": "مكتبة plutoprint — مكتبة plutoprint للغة APL للغة APL",
-  "description": "مكتبة plutoprint للغة APL. كلمات عربية للغة APL تلف حزمة plutoprint.",
-  "entry": "plutoprint_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "plutoprint"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "plutoprint"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-plutoprint"
+ "name": "plutoprint",
+ "package": "plutoprint",
+ "version": "1.0.0",
+ "title": "مكتبة plutoprint للغة APL",
+ "description": "مكتبة plutoprint للغة APL. كلمات عربية للغة APL تلف حزمة plutoprint.",
+ "entry": "plutoprint_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "plutoprint"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "plutoprint"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-plutoprint"
 }
