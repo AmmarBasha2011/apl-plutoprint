@@ -3,7 +3,7 @@
  "package": "plutoprint",
  "version": "1.0.0",
  "title": "مكتبة plutoprint للغة APL",
- "description": "مكتبة plutoprint للغة APL. كلمات عربية للغة APL تلف حزمة plutoprint.",
+ "description": "تحويل HTML إلى مستندات مقسّمة صفحات بأسماء عربية: الرسم والصور والخطوط.",
  "entry": "plutoprint_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
