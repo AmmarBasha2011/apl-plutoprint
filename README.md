@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة plutoprint للغة APL
 
 مكتبة plutoprint للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `plutoprint`.
